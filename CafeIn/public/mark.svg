@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68" fill="#102f51">
+<path d="M4 42Q0 26 15 25Q13 17 21 14Q30 10 32 3Q34 10 43 14Q51 17 49 25Q64 26 60 42" fill="none" stroke="#102f51" stroke-width="2.5"/>
+<path d="M32 54Q32 36 26 34Q20 26 29 28Q28 23 32 20Q36 23 35 28Q44 26 38 34Q32 36 32 54"/>
+<path id="leaf" d="M32 64Q29 45 17 45C9 46 11 34 19 37Q30 40 32 64M31 64Q25 54 19 57C10 58 15 47 22 51Q29 53 31 64"/>
+<use href="#leaf" transform="translate(64 0) scale(-1 1)"/>
+<circle cx="32" cy="64" r="3"/>
+</svg>
